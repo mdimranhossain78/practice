@@ -1,3 +1,44 @@
-body{
-    background-color: red;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.banner{
+    background-image: url(../images/banner/banner3.png);
+    width: 100%;
+    height: 808px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.banner-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    margin-right: 230px;
+}
+.banner-container h2{
+    width: 525px;
+    font-size: 65px;
+    font-weight: bold;
+    color:aliceblue;
+    margin: 216px 0 24px;
+}
+.banner-container p{
+    width: 494px;
+    line-height: 26px ;
+    color:#fff;
+    margin-bottom: 32px;
+}
+.banner-container button{
+    padding: 20px 25px;
+    border:none;
+    border-radius: 5px;
+    background: #fff;
 }
